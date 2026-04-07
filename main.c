@@ -2,7 +2,7 @@
 #include <string.h>
 int main(int argc, char **argv)
 {
-	printf("Hello world!\n");
+	printf("Hello, world!\n");
 	char name[255];
 	printf("Enter your name: ");
 	fgets(name, 255, stdin);
